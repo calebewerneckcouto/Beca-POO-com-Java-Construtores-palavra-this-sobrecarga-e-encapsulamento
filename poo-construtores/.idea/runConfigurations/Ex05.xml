@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="05 - Palavra this" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ex05_this.application.Program" />
+    <module name="poo-construtores" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="03 - Sobrecarga" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ex03_sobrecarga.application.Program" />
+    <module name="poo-construtores" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

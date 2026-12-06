@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Exercicio - Conta bancaria" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="exercicio_conta.application.Program" />
+    <module name="poo-construtores" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

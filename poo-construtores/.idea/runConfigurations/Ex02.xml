@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="02 - Construtor" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ex02_construtor.application.Program" />
+    <module name="poo-construtores" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

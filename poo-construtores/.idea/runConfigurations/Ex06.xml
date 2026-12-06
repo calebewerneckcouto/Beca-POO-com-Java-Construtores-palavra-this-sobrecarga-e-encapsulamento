@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="06 - Modificadores de acesso" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ex06_modificadores.application.Program" />
+    <module name="poo-construtores" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
